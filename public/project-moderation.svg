@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80">
+  <rect width="120" height="80" rx="10" fill="#07122a" />
+  <g fill="#06b6d4">
+    <circle cx="24" cy="40" r="10" />
+    <path d="M44 25h36v10H44z" />
+    <path d="M44 45h36v10H44z" />
+  </g>
+  <text x="60" y="72" font-size="8" fill="#94a3b8" text-anchor="middle">Moderation</text>
+</svg>

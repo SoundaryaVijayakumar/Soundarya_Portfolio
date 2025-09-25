@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80">
+  <rect width="120" height="80" rx="10" fill="#07122a" />
+  <g fill="#34d399">
+    <path d="M20 20h80v30H60l-8 8-6-8H20z" />
+  </g>
+  <text x="60" y="72" font-size="8" fill="#94a3b8" text-anchor="middle">Chatbot</text>
+</svg>
